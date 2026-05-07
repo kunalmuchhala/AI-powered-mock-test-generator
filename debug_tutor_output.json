@@ -1,0 +1,73 @@
+{
+  "is_simple_text": false,
+  "requires_images": true,
+  "title": "Understanding Friction",
+  "sections": [
+    {
+      "heading": "What is Friction?",
+      "emoji": "\ud83d\udede",
+      "definition": "Friction is a force that opposes the relative motion of two surfaces in contact. It plays a crucial role in everyday activities, such as walking, driving, and holding objects.",
+      "image_query": "friction force diagram",
+      "explanation": [
+        "Frictional forces are categorized into two types: static friction and kinetic friction.",
+        "Static friction occurs when an object is at rest and resists the initiation of motion, while kinetic friction occurs when an object is sliding over a surface."
+      ],
+      "examples": [
+        "When pushing a book on a table, static friction prevents it from moving until enough force is applied.",
+        "Once the book starts sliding, kinetic friction acts on it, which is usually less than the maximum static friction."
+      ],
+      "exam_points": [
+        "Static friction can vary in magnitude up to a maximum value, while kinetic friction is generally constant.",
+        "The coefficients of static and kinetic friction depend on the materials in contact."
+      ],
+      "formula": {
+        "static_friction": "f_s,max = \u03bc_s * F_N",
+        "kinetic_friction": "f_k = \u03bc_k * F_N"
+      },
+      "images": [
+        {
+          "thumbnail": "http://labman.phys.utk.edu/phys221core/modules/m3/images/Image1361.gif",
+          "original": "http://labman.phys.utk.edu/phys221core/modules/m3/images/Image1361.gif",
+          "title": "Friction (article) | Friction force | Khan Academy"
+        },
+        {
+          "thumbnail": "https://ecampusontario.pressbooks.pub/app/uploads/sites/4893/2025/03/image-7.1.png",
+          "original": "https://ecampusontario.pressbooks.pub/app/uploads/sites/4893/2025/03/image-7.1.png",
+          "title": "Diagram of Friction"
+        },
+        {
+          "thumbnail": "https://cdn.britannica.com/99/199699-050-C6E0730C/Diagram-kinetic-friction-static-friction-act-upon-objects-rest-motion.jpg",
+          "original": "https://cdn.britannica.com/99/199699-050-C6E0730C/Diagram-kinetic-friction-static-friction-act-upon-objects-rest-motion.jpg",
+          "title": "Friction: Explanation, Review, and Examples | Albert Blog & Resources"
+        },
+        {
+          "thumbnail": "http://www.problemsphysics.com/forces/friction/example_1_2.png",
+          "original": "http://www.problemsphysics.com/forces/friction/example_1_2.png",
+          "title": "Friction - Wikipedia"
+        },
+        {
+          "thumbnail": "https://cdn1.byjus.com/wp-content/uploads/2020/02/Frictional-Force.png",
+          "original": "https://cdn1.byjus.com/wp-content/uploads/2020/02/Frictional-Force.png",
+          "title": "7.1 Concepts: Force of Friction and Normal Force; Free Body Diagrams \u2013 College Physics \u2013 Fundamentals and Applications"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "thumbnail": "https://as2.ftcdn.net/v2/jpg/02/05/13/63/1000_F_205136307_72B5p0u2323EuRN5EKkGu52WlkgldiSa.jpg",
+      "original": "https://as2.ftcdn.net/v2/jpg/02/05/13/63/1000_F_205136307_72B5p0u2323EuRN5EKkGu52WlkgldiSa.jpg",
+      "title": "Friction - Wikipedia"
+    },
+    {
+      "thumbnail": "https://static.vecteezy.com/system/resources/previews/009/626/309/large_2x/physics-friction-images-rolling-friction-static-friction-sliding-friction-vector.jpg",
+      "original": "https://static.vecteezy.com/system/resources/previews/009/626/309/large_2x/physics-friction-images-rolling-friction-static-friction-sliding-friction-vector.jpg",
+      "title": "What is friction? | Live Science"
+    },
+    {
+      "thumbnail": "https://static.vecteezy.com/system/resources/previews/008/334/973/original/friction-of-different-surfaces-free-vector.jpg",
+      "original": "https://static.vecteezy.com/system/resources/previews/008/334/973/original/friction-of-different-surfaces-free-vector.jpg",
+      "title": "Friction | Definition, Types, & Formula | Britannica"
+    }
+  ]
+}
